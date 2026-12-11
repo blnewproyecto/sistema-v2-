@@ -161,6 +161,7 @@ const menuData = {
   ],
   alimentosDulcesYPostres: [
     { nombre: "BISQUET", precio: 29 },
+    { nombre: "XTRA FRUIT", precio: 10 },
     { nombre: "DONAS CUBIERTAS", precio: 39 },
     { nombre: "DONAS TURIN", precio: 49 },
     { nombre: "Hot Cakes", precio: 80 },
